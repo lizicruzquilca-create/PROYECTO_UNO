@@ -1,4 +1,4 @@
-# ejecicio 1
+
 from src.operaciones.suma import sumar
 from src.operaciones.resta import restar
 from src.utilidades.mayor_que import verificar_edad
