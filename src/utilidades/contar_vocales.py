@@ -1,3 +1,4 @@
+#contar vocales
 def contar_vocales(palabra):
   vocales = "aeiouAEIOU"
   contador = 0
